@@ -2,6 +2,18 @@
 
 Claude Code skill：读取会议录音链接或逐字稿，自动识别会议类型，输出结构化笔记。
 
+## 在 Helio 安装
+
+本仓库根目录的 `SKILL.md` 已是 Helio 技能格式（YAML frontmatter: name + description）。在 Helio 里直接粘贴本仓库链接即可安装：
+
+```
+https://github.com/YoriHan/meeting-notes
+```
+
+安装后用自然语言触发（不是 `/命令`），例如「整理这个会议纪要 <链接>」「整理访谈 <逐字稿>」。
+
+---
+
 ## 功能
 
 **团队会议** → 主题分区摘要 + 人员 Todo + 待决策事项
